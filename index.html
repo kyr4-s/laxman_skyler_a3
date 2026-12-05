@@ -10,20 +10,23 @@
     
     <title>Home Page</title>
     <style>
-    /* style sheet */
+      
       body {
         margin: 0;
-        font-family: Shippori Mincho, serif;
+        font-family: "Goudy Old Style", Palatino, serif;
+        color: #2B1A0E;
+        background-color: #D3C996;
       }
       
       .container {
         width: 1200px;
+        max-width: 1200px;
         margin: 0 auto;
       }
       
       nav ul {
         list-style: none;
-        margin: 0 auto;
+        margin: 0;
         padding: 0;
       }
       
@@ -32,11 +35,62 @@
         margin-right: 24px;
       }
       
-      nav ul::after {
-      content: "";
-      display: table;
-      clear: both;
+      .clear {
+        clear: both
       }
+      
+      .hero {
+        position: relative;
+        height: 1000px;
+      }
+      
+      .tigers {
+        position: absolute;
+        top: 0;
+        left: 25px;
+        left: 1150px;
+        height: 650px;
+      }
+      
+      .skyler {
+        position: absolute;
+        top: 550px;
+        left: 30px;
+        width: 1140px;
+        height: 385px;
+      }
+      
+      h1 {
+        position: absolute;
+        top: 430px;
+        left: 40px;
+        font-size: 80px;
+        margin: 0;
+      }
+      
+      .who {
+        position: absolute;
+        top: 60px;
+        right: 40px;
+        font-size: 24px;
+      }
+      
+      a:link {
+        color: #2B1A0E
+      }
+      
+      a:visited {
+        color: #2B1A0E
+      }
+      
+      a:hover {
+        color: #93565A
+      }
+      
+      a:active {
+        color: #6B3A3E
+      }
+    
     </style>
   </head>
   <body>
@@ -50,12 +104,23 @@
           <li><a href="projects.html">Projects</a></li>
           </ul>
         </nav>
+        <div class="clear"></div>
+        
       </div>
     </header>
     
     <main>
       <div class="container">
-        <h1>Home</h1>
+        
+        <div class="hero">
+          
+           <img src="tigers-hp.png" width="1162" height="656" alt="three pink tigers facing left" class="tigers">
+          <img src="skyler-hp.png" width="1130" height="413" alt="skyler intro" class="skyler">
+          
+          <h1>hi, i'm</h1>
+          <a class="who" href="about.html">(wait, who?)</a>
+          
+        </div>
       </div>
     </main>
     
@@ -67,3 +132,4 @@
     
   </body>
 </html>
+
