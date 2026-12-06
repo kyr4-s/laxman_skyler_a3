@@ -41,6 +41,14 @@
       top: -85px;
     }
     
+    .tiger-logo-2 {
+        width: 100px;
+        height: auto;
+        position: absolute;
+        left: 0;
+        margin-top: 20px;
+      }
+    
     .projects {
       width: 1200px;
       margin: 0 auto;
@@ -117,24 +125,32 @@
         margin: 0 auto;
         background-color: #2A180B;
         color: #D3C996;
-        text-align: center;
-        padding-top: 25px;
         box-sizing: border-box;
-      }
-      
-      footer .thanks {
-        font-size: 28px;
-        margin: 0 0 12px 0;
       }
       
       footer .container {
         width: 1200px;
+        height: 150px;
         margin: 0 auto;
-        text-align: center;
+        position: relative;
       }
       
-      footer p {
-        margin: 10px 0;
+      footer .thanks {
+        font-size: 28px;
+        margin: 0;
+        position: absolute;
+        right: 12;
+        margin-top: 55px;
+    
+      }
+    
+      footer .copyright {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100px;
+        margin: 0;
+        text-align: center;
       }
       
       main {
@@ -208,13 +224,14 @@
     </main>
     
      <footer>
-    <div class="container">
+      <div class="container">
+          
+          <img src="tigerdrawing-footer.png" alt="hand drawn tiger logo brown" class="tiger-logo-2">
+          
         <p class="thanks">thanks for stopping by :)</p>
-        <p>Skyler Laxman</p>
-        <p>© 2026 Skyler Laxman. All rights reserved.</p>
+        <p class="copyright">© 2026 Skyler Laxman. All rights reserved.</p>
     </div>
-    </footer>
+  </footer>
     
   </body>
 </html>
- 
