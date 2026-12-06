@@ -10,65 +10,157 @@
     
     <title>About Page</title>
     <style>
-    /* add style sheet*/
-      body {
-        margin: 0;
-        font-family: Shippori Mincho, serif;
+    body {
+        width: 1440px;
+        margin: 0 auto;
+        font-family: "Goudy Old Style", Palatino, serif;
+        color: #2B1A0E;
+        background-color: #D3C996;
       }
       
       .container {
-        list-style: none;
-        margin: 0;
-        padding: 0;
+        width: 1200px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      
+      .heading {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 1200px;
+        height: auto;
+      }
+      
+      .lotus {
+        position: absolute;
+        top: 420px;
+        left: 0;
+        width: 1200px;
+        height: auto;
+      }
+      
+      .skyler {
+        position: absolute;
+        top: 270px;
+        left: 400px;
+        width: 390px;
+        height: 367px;
       }
       
       nav ul {
         list-style: none;
         margin: 0;
-        padding: 0;
+        padding: 20px 0;
+        text-align: right;
       }
       
       nav li {
-        float: left;
-        margin-right: 24px;
+        display: inline-block;
+        margin-left: 35px;
+        font-size: 24px;
       }
       
-      nav ul::after {
-        content: "";
-        display: table;
-        clear: both;
+      nav a {
+        text-decoration: none;
+        color: #2B1A0E;
       }
+      
+      .clear {
+        clear: both
+      }
+      
+      .hero {
+        position: relative;
+        top: 0;
+        height: 1000px;
+      }
+      
+      footer {
+        width: 1440px;
+        height: 150px;
+        margin: 0 auto;
+        background-color: #2A180B;
+        color: #D3C996;
+        text-align: center;
+        padding-top: 25px;
+        box-sizing: border-box;
+      }
+      
+      footer .container {
+        width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      
+      footer p {
+        margin: 10px 0;
+      }
+      
+      main {
+        min-height: 1200px;
+      }
+      
+      a:link {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:visited {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:hover {
+        color: #93565A;
+        text-decoration: none;
+      }
+      
+      a:active {
+        color: #6B3A3E;
+        text-decoration: none;
+      }
+
     </style>
   </head>
   <body>
     
     <header>
-    <div class="container">
-      <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="current">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        </ul>
-      </nav>
+      <div class="container">
+        <nav>
+        <ul>
+          <li><a href="index.html" class="current">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          </ul>
+        </nav>
+        <div class="clear"></div>
+        
       </div>
     </header>
     
     <main>
       <div class="container">
-        <h1>About</h1>
+        
+        <div class="hero">
+          
+           <img src="heading-ap.png" width="1188" height="526" alt="about me hand drawn heading" class="heading">
+          <img src="skylerphoto-ap.png" width="390" height="367" alt="photo of skyler laxman" class="skyler">
+          <img src="lotus-ap.png" width="1224" height="594" alt="lotus background image" class="lotus">
+          
+        </div>
       </div>
     </main>
     
     <footer>
       <div class="container">
-        <!--footer content -->
+        <p>Skyler Laxman</p>
+        <p>© 2026 Skyler Laxman. All rights reserved.</p>
       </div>
     </footer>
-
+    
   </body>
 </html>
-
 
 
 
