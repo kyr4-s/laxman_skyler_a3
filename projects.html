@@ -27,12 +27,41 @@
       }
       
       .heading {
-        position: absolute;
-        top: 100px;
-        left: 0;
+        display: block;
         width: 1200px;
         height: auto;
+        margin: 50px auto 20px auto;
       }
+    
+    .projects {
+      width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .project-labels {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      text-align: center;
+      margin-top: 5px;
+    }
+    
+    .digital {
+      color: #915958;
+    }
+    
+    .redesign {
+      color: #58572F;
+    }
+    
+    .p5 {
+      color: #BC9191;
+    }
+  
+    .hirono {
+      width: 1141px;
+      height: auto;
+      display: block;
+    }
       
       nav ul {
         list-style: none;
@@ -51,6 +80,14 @@
         text-decoration: none;
         color: #2B1A0E;
       }
+    
+    .project-labels a {
+      display: inline-block;
+      font-size: 34px;
+      font-weight: bold;
+      text-decoration: underline;
+      justify-self: center;
+    }
       
       .clear {
         clear: both
@@ -92,25 +129,30 @@
         min-height: 1200px;
       }
       
-      a:link {
+      nav a:link {
+        color: #2B1A0E;
+        text-decoration: none;
+  
+      }
+      
+      nav a:visited {
         color: #2B1A0E;
         text-decoration: none;
       }
       
-      a:visited {
-        color: #2B1A0E;
-        text-decoration: none;
-      }
-      
-      a:hover {
+      nav a:hover {
         color: #93565A;
         text-decoration: none;
       }
       
-      a:active {
+      nav a:active {
         color: #6B3A3E;
         text-decoration: none;
       }
+    
+    .project-labels a:hover {
+      color: #2B190B;
+    }
 
   </style>
   </head>
@@ -131,26 +173,33 @@
     <main>
     <div class="container">
       
-      <!--projects overview with links to projects-->
-      <ul>
-        <li><a href="digital-artwork.html">Digital Artwork</a></li>
-        <li><a href="website-redesign.html">Website Redesign</a></li>
-        <li><a href="p5-js.html">P5.JS</a></li>
-      </ul>
-      
     <div class="hero">
          <img src="projectoverview-pp.png" width="1156" height="205" alt="project overview heading" class="heading">
-          <img src="hironos-pp.png" width="390" height="367" alt="three hirono figurines" class="hirono">
-    
-      </div>  
+      
+      <div class="projects">
+          
+          <img src="hironos-pp.png" width="1141" height="694" alt="three hirono figurines" class="hirono">
+        
+        <div class="project-labels">
+          
+          <a href="digital-artwork.html" class="digital">digital artwork</a>
+          <a href="website-redesign.html" class="redesign">website redesign</a>
+          <a href="p5-js.html" class="p5">p5.js</a>
         </div>
+      </div>
+       
+      </div>
+      </div>  
     </main>
     
-    <footer>
+     <footer>
     <div class="container">
-      <!--footer content here -->
-      </div>
+        <p class="thanks">thanks for stopping by :)</p>
+        <p>Skyler Laxman</p>
+        <p>© 2026 Skyler Laxman. All rights reserved.</p>
+    </div>
     </footer>
     
   </body>
 </html>
+
