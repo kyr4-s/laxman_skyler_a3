@@ -12,31 +12,106 @@
   <style>
   /*inser styel sheet*/
     body {
-      margin: 0;
-      font-family: Shippori Mincho, serif;
-    }
-    
-    .container {
-      width: 1200px;
-      margin: 0 auto;
-    }
-    
-    nav ul {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-    
-    nav li {
-      float: left;
-      margin-right: 24px;
-    }
-    
-    nav ul::after {
-      content: "";
-      display: table;
-      clear: both;
-    }
+        width: 1440px;
+        margin: 0 auto;
+        font-family: "Goudy Old Style", Palatino, serif;
+        color: #2B1A0E;
+        background-color: #D3C996;
+      }
+      
+      .container {
+        width: 1200px;
+        max-width: 1200px;
+        margin: 0 auto;
+        position: relative;
+      }
+      
+      .heading {
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 1200px;
+        height: auto;
+      }
+      
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 20px 0;
+        text-align: right;
+      }
+      
+      nav li {
+        display: inline-block;
+        margin-left: 35px;
+        font-size: 24px;
+      }
+      
+      nav a {
+        text-decoration: none;
+        color: #2B1A0E;
+      }
+      
+      .clear {
+        clear: both
+      }
+      
+      .hero {
+        position: relative;
+        top: 0;
+        height: 1000px;
+      }
+      
+      footer {
+        width: 1440px;
+        height: 150px;
+        margin: 0 auto;
+        background-color: #2A180B;
+        color: #D3C996;
+        text-align: center;
+        padding-top: 25px;
+        box-sizing: border-box;
+      }
+      
+      footer .thanks {
+        font-size: 28px;
+        margin: 0 0 12px 0;
+      }
+      
+      footer .container {
+        width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      
+      footer p {
+        margin: 10px 0;
+      }
+      
+      main {
+        min-height: 1200px;
+      }
+      
+      a:link {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:visited {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:hover {
+        color: #93565A;
+        text-decoration: none;
+      }
+      
+      a:active {
+        color: #6B3A3E;
+        text-decoration: none;
+      }
+
   </style>
   </head>
   <body>
@@ -55,14 +130,20 @@
     
     <main>
     <div class="container">
-      <h1>Projects</h1>
+      
       <!--projects overview with links to projects-->
       <ul>
         <li><a href="digital-artwork.html">Digital Artwork</a></li>
         <li><a href="website-redesign.html">Website Redesign</a></li>
         <li><a href="p5-js.html">P5.JS</a></li>
       </ul>
-      </div>
+      
+    <div class="hero">
+         <img src="projectoverview-pp.png" width="1156" height="205" alt="project overview heading" class="heading">
+          <img src="hironos-pp.png" width="390" height="367" alt="three hirono figurines" class="hirono">
+    
+      </div>  
+        </div>
     </main>
     
     <footer>
@@ -73,4 +154,3 @@
     
   </body>
 </html>
-
