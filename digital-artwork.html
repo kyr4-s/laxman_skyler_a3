@@ -2,7 +2,7 @@
 <html lang="en-ca">
   <head>
     <meta charset="utf-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,33 +10,139 @@
     
     <title>Digital Artwork</title>
     <style>
-    /* style sheet*/
-      body {
-        margin: 0;
-        font-family: Shippori Mincho, serif;
+    body {
+        width: 1440px;
+        margin: 0 auto;
+        font-family: "Goudy Old Style", Palatino, serif;
+        color: #2B1A0E;
+        background-color: #D3C996;
       }
       
       .container {
         width: 1200px;
+        max-width: 1200px;
         margin: 0 auto;
+        position: relative;
+      }
+      
+      .heading {
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 1200px;
+        height: auto;
+        margin-top: -22px;
+      }
+      
+      .tiger-logo {
+        width: 100px;
+        height: auto;
+        position: absolute;
+        top: -85px;
+      }
+      
+      .tiger-logo-2 {
+        width: 100px;
+        height: auto;
+        position: absolute;
+        left: 0;
+        margin-top: 20px;
+      }
+      
+      
+      .hero h2 {
+        color: #58572F;
+        font-family: "Goudy Old Style", Palatino, serif;
+        font-weight: bold;
+        margin: 0;
       }
       
       nav ul {
         list-style: none;
         margin: 0;
-        padding: 0;
+        padding: 75px 0 20px 0;
+        text-align: right;
       }
       
       nav li {
-        float: left;
-        margin-right: 24px;
-        }
-      
-       nav ul::after {
-          content: "";
-          display: table;
-          clear: both;
+        display: inline-block;
+        margin-left: 35px;
+        font-size: 24px;
       }
+      
+      nav a {
+        text-decoration: none;
+        color: #2B1A0E;
+      }
+      
+      .clear {
+        clear: both
+      }
+      
+      .hero {
+        position: relative;
+        top: 0;
+        height: 1000px;
+      }
+      
+      footer {
+        width: 1440px;
+        height: 150px;
+        margin: 0 auto;
+        background-color: #2A180B;
+        color: #D3C996;
+        box-sizing: border-box;
+      }
+      
+      footer .container {
+        width: 1200px;
+        height: 150px;
+        margin: 0 auto;
+        position: relative;
+      }
+      
+      footer .thanks {
+        font-size: 28px;
+        margin: 0;
+        position: absolute;
+        right: 12px;
+        margin-top: 55px;
+    
+      }
+    
+      footer .copyright {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100px;
+        margin: 0;
+        text-align: center;
+      }
+      
+      main {
+        min-height: 1200px;
+      }
+      
+      a:link {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:visited {
+        color: #2B1A0E;
+        text-decoration: none;
+      }
+      
+      a:hover {
+        color: #93565A;
+        text-decoration: none;
+      }
+      
+      a:active {
+        color: #6B3A3E;
+        text-decoration: none;
+      }
+
     </style>
   </head>
   <body>
@@ -55,16 +161,26 @@
     
     <main>
       <div class="container">
+        
+        <div class="hero">
+          
+          <img src="tigerdrawing-hero.png" alt="hand drawn tiger logo" class="tiger-logo">
+        
         <h1>Digital Artwork</h1>
         <p><a href="projects.html">&larr; Back to Projects</a></p>
+      </div>
       </div>
     </main>
     
     <footer>
-    <div class="container">
-      <!-- footer content-->
-      </div>
-    </footer>
+      <div class="container">
+          
+          <img src="tigerdrawing-footer.png" alt="hand drawn tiger logo brown" class="tiger-logo-2">
+          
+        <p class="thanks">thanks for stopping by :)</p>
+        <p class="copyright">© 2026 Skyler Laxman. All rights reserved.</p>
+    </div>
+  </footer>
     
 </body>
 </html>
