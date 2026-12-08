@@ -38,7 +38,7 @@
         width: 100px;
         height: auto;
         position: absolute;
-        top: -85px;
+        top: -107px;
       }
       
       .tiger-logo-2 {
@@ -82,7 +82,98 @@
       .hero {
         position: relative;
         top: 0;
-        height: 1000px;
+        box-sizing: border-box;
+        padding-top: 80px;
+        padding-bottom: 100px;
+      }
+      
+      .about {
+        width: 380px;
+        padding: 24px;
+        font-size: 24px;
+        line-height: 1.6;
+      }
+      
+      .about p {
+        margin: 0;;
+      }
+      
+      .layout {
+        display: grid;
+        grid-template-columns: 400px 400px 400px;
+        margin-top: 0;
+      }
+      
+      .back-link {
+        margin: 0 0 40px 0;
+        font-size: 30px;
+      }
+      
+      .sidebar {
+        grid-column: 1;
+        display: grid;
+        grid-template-rows: 180px auto auto;
+        gap: 20px;
+        justify-items: center;
+      }
+      
+      .box {
+        background-color: #C97A78;
+        color: #482B2B;
+        border-radius: 24px;
+        box-sizing: border-box;
+      }
+      
+      .banner {
+        display: grid;
+        grid-template-columns: 100px 65px 1fr;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        height: 180px;
+        width: 380px;
+        padding: 20px 24px;
+      }
+      
+      .banner img {
+        height: 140px;
+        width: auto; 
+      }
+      
+      .banner .number {
+        font-family: "Shippori Mincho", serif;
+        font-weight: 600;
+        font-size: 64px;
+        line-height: 1;
+        margin: 0;
+        margin-left: 7.5px;
+      }
+      
+      .banner .title {
+        font-family: "Shippori Mincho", serif;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 1.15;
+        margin: 0;
+        padding-left: 40px;
+      }
+      
+      .info {
+        width: 380px;
+        height: 400px;
+        font-size: 16px;
+        padding: 16px;
+        line-height: 1.6;
+
+      }
+      
+      .info ol {
+        margin: 0;
+        padding-left: 24px;
+      }
+      
+      .info li {
+        margin-bottom: 24px;
       }
       
       footer {
@@ -117,10 +208,6 @@
         top: 100px;
         margin: 0;
         text-align: center;
-      }
-      
-      main {
-        min-height: 1200px;
       }
       
       a:link {
@@ -163,11 +250,40 @@
       <div class="container">
         
         <div class="hero">
+          <p class="back-link"><a href="projects.html">&larr; Back to Projects</a></p>
+          
+          <div class="layout">
+            <div class="sidebar">
+              <div class="box banner">
+                <img src="da_hirono-pp.png" alt="hirono figurine">
+                <p class="number">01</p>
+                <p class="title">digital<br>artwork</p>
+              </div>
+              
+              <div class="box about">
+                <p>
+                  Stacking pixels and layers in Procreate 
+                </p>
+              </div>
+              
+              <div class="box info">
+                <p>
+                  The titles may seem random, but are usually based off current feelings or thoughts. 
+                </p>
+                <ol>
+                  <li><i>Surface Level</i></li>
+                  <li><i>Established</i></li>
+                  <li><i>i can't believe she would feel that!</i></li>
+                  <li><i>i manifest fortune so i find myself full of life.</i></li>
+                  <li><i>she's alive and well.</i></li>
+                  <li><i>Winter Storm</i></li>
+                </ol>
+              </div>
+            </div>
+          </div>
           
           <img src="tiger-da.png" alt="hand drawn tiger logo" class="tiger-logo">
-        
-        <h1>Digital Artwork</h1>
-        <p><a href="projects.html">&larr; Back to Projects</a></p>
+    
       </div>
       </div>
     </main>
