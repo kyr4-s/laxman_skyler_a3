@@ -176,6 +176,76 @@
         margin-bottom: 24px;
       }
       
+/*AI was used to help create the slideshow*/
+      .slideshow {
+        grid-column: 2 / 4;
+        margin-left: 30px;
+        background-color: #AAA75D;
+        border-radius: 24px;
+        box-sizing: border-box;
+        padding: 24px 16px 56px 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        position: relative;
+      }
+
+      .slides {
+        flex: 1;
+        align-self: stretch;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s;
+      }
+
+      .slide.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .arrow {
+        flex: 0 0 48px;
+        width: 48px;
+        height: 48px;
+        border: none;
+        border-radius: 50%;
+        background-color: #252717;
+        color: #AAA75D;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+      }
+
+      .arrow:hover,
+      .arrow:focus-visible {
+        background-color: #58572F;
+        color: #E1B4A1;
+      }
+
+      .slide-count {
+        position: absolute;
+        bottom: 20px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        text-align: center;
+        font-size: 18px;
+        color: #252717;
+      }
+/* end of AI slideshow help*/
+      
       footer {
         width: 1440px;
         height: 150px;
@@ -299,6 +369,25 @@
               </div>
               
             </div>
+<!--AI was used to help create the slideshow-->
+            <div class="slideshow">
+              <button class="arrow prev" type="button" aria-label="Previous slide">&larr;</button>
+
+              <div class="slides">
+                <img class="slide active" src="home_page.png" alt="Redesigned home page">
+                <img class="slide" src="B&amp;B_rooms.png" alt="Redesigned B&amp;B rooms page">
+                <img class="slide" src="location_&amp;_attraction.png" alt="Redesigned location and attractions page">
+                <img class="slide" src="about_us.png" alt="Redesigned about us page">
+                <img class="slide" src="original_website_site_map.png" alt="Site map of the original website">
+                <img class="slide" src="website_redesign_site_map.png" alt="Site map of the redesigned website">
+              </div>
+
+              <button class="arrow next" type="button" aria-label="Next slide">&rarr;</button>
+              <p class="slide-count">1 / 6</p>
+              
+              </div>
+<!--end of AI use for slideshow-->
+            
           </div>
           
           <img src="tiger-wr.png" alt="hand drawn tiger logo" class="tiger-logo">
@@ -316,6 +405,38 @@
         <p class="copyright">© 2026 Skyler Laxman. All rights reserved.</p>
     </div>
   </footer>
+  
+<!--AI was used for the Javascript section of the slideshow-->
+    <script>
+  const slides = document.querySelectorAll('.slide');
+  const count = document.querySelector('.slide-count');
+  let current = 0;
+
+  function showSlide(index) {
+    slides[current].classList.remove('active');
+    current = (index + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    count.textContent = (current + 1) + ' / ' + slides.length;
+  }
+
+  document.querySelector('.prev').addEventListener('click', function () {
+    showSlide(current - 1);
+  });
+
+  document.querySelector('.next').addEventListener('click', function () {
+    showSlide(current + 1);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') showSlide(current - 1);
+    if (e.key === 'ArrowRight') showSlide(current + 1);
+  });
+</script>
+<!-- end of AI Javascript section-->
+    
+  </body>
+</html>
+
   
     
   </body>
