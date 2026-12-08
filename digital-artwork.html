@@ -177,6 +177,75 @@
         margin-bottom: 24px;
       }
       
+      /* AI was used to help create the slideshow*/
+      .slideshow {
+        grid-column: 2 / 4;
+        margin-left: 30px;
+        background-color: #C97A78;
+        border-radius: 24px;
+        box-sizing: border-box;
+        padding: 24px 16px 56px 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        position: relative;
+      }
+
+      .slides {
+        flex: 1;
+        align-self: stretch;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s;
+      }
+
+      .slide.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .arrow {
+        flex: 0 0 48px;
+        width: 48px;
+        height: 48px;
+        border: none;
+        border-radius: 50%;
+        background-color: #2B190B;
+        color: #D9CF9C;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+      }
+
+      .arrow:hover,
+      .arrow:focus-visible {
+        background-color: #482B2B;
+      }
+
+      .slide-count {
+        position: absolute;
+        bottom: 20px;
+        left: 0;
+        right: 0;
+        margin: 0;
+        text-align: center;
+        font-size: 18px;
+        color: #482B2B;
+      } 
+      /* end of AI slideshow help */
+      
       footer {
         width: 1440px;
         height: 150px;
@@ -281,7 +350,25 @@
                 </ol>
               </div>
             </div>
+            
+            <!--Ai was used to help create the slideshow-->
+            <div class="slideshow">
+              <button class="arrow prev" type="button" aria-label="Previous artwork">&larr;</button>
+
+              <div class="slides">
+                <img class="slide active" src="1.png" alt="Digital artwork 1: Surface Level">
+                <img class="slide" src="2.png" alt="Digital artwork 2: Established">
+                <img class="slide" src="3.png" alt="Digital artwork 3">
+                <img class="slide" src="4.png" alt="Digital artwork 4">
+                <img class="slide" src="5.png" alt="Digital artwork 5">
+                <img class="slide" src="6.png" alt="Digital artwork 6: Winter Storm">
+              </div>
+
+              <button class="arrow next" type="button" aria-label="Next artwork">&rarr;</button>
+              <p class="slide-count">1 / 6</p>
+            </div>
           </div>
+          <!-- end of AI help for slideshow-->
           
           <img src="tiger-da.png" alt="hand drawn tiger logo" class="tiger-logo">
     
@@ -298,6 +385,34 @@
         <p class="copyright">© 2026 Skyler Laxman. All rights reserved.</p>
     </div>
   </footer>
+    
+  <!-- AI was used to help generate the Javascript section of the slideshow-->
+    <script>
+  const slides = document.querySelectorAll('.slide');
+  const count = document.querySelector('.slide-count');
+  let current = 0;
+
+  function showSlide(index) {
+    slides[current].classList.remove('active');
+    current = (index + slides.length) % slides.length;
+    slides[current].classList.add('active');
+    count.textContent = (current + 1) + ' / ' + slides.length;
+  }
+
+  document.querySelector('.prev').addEventListener('click', function () {
+    showSlide(current - 1);
+  });
+
+  document.querySelector('.next').addEventListener('click', function () {
+    showSlide(current + 1);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') showSlide(current - 1);
+    if (e.key === 'ArrowRight') showSlide(current + 1);
+  });
+</script>
+<!--  end of AI Javascript section of the slideshow-->
     
   </body>
 </html>
