@@ -1,3 +1,7 @@
+<!--AI Tool: Claude - all usage for this digital-artwork.html
+1. Used to create the slideshow element, as we did not learn this in class. New attributes that were not covered in class, appearing throughout the CSS style sheet and HTML code regarding the slideshow was generated through claude. This includes the Javascript code.
+2. Used to help figure out how to switch between a project page and the project overview page-->
+
 <!DOCTYPE html>
 <html lang="en-ca">
   <head>
@@ -177,7 +181,6 @@
         margin-bottom: 24px;
       }
       
-      /* AI was used to help create the slideshow*/
       .slideshow {
         grid-column: 2 / 4;
         margin-left: 30px;
@@ -244,7 +247,6 @@
         font-size: 18px;
         color: #482B2B;
       } 
-      /* end of AI slideshow help */
       
       footer {
         width: 1440px;
@@ -351,7 +353,6 @@
               </div>
             </div>
             
-            <!--Ai was used to help create the slideshow-->
             <div class="slideshow">
               <button class="arrow prev" type="button" aria-label="Previous artwork">&larr;</button>
 
@@ -368,7 +369,6 @@
               <p class="slide-count">1 / 6</p>
             </div>
           </div>
-          <!-- end of AI help for slideshow-->
           
           <img src="tiger-da.png" alt="hand drawn tiger logo" class="tiger-logo">
     
@@ -385,8 +385,7 @@
         <p class="copyright">© 2026 Skyler Laxman. All rights reserved.</p>
     </div>
   </footer>
-    
-  <!-- AI was used to help generate the Javascript section of the slideshow-->
+  
     <script>
   const slides = document.querySelectorAll('.slide');
   const count = document.querySelector('.slide-count');
@@ -412,7 +411,6 @@
     if (e.key === 'ArrowRight') showSlide(current + 1);
   });
 </script>
-<!--  end of AI Javascript section of the slideshow-->
     
   </body>
 </html>
