@@ -128,6 +128,55 @@
         height: 1000px;
       }
       
+      /* AI was used to help create this hover + blurb pop-up effect*/
+      .hero h2.has-blurb {
+        cursor: default;
+      }
+      
+      .hero h2.has-blurb:hover, .hero h2.has-blurb:focus {
+        z-index: 10;
+        outline: none;
+      }
+      
+      .blurb {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        margin-top: 8px;
+        width: 410px;
+        padding: 18px 20px;
+        box-sizing: border-box;
+        background-color: #2B190B;
+        color: #D9CF9C;
+        font-size: 17px;
+        font-weight: normal;
+        line-height: 1.5;
+        text-align: left;
+        border-radius: 4px;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-4px);
+        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+        pointer-events: none;
+        }
+      
+      .blurb::before {
+        content: "";
+        position: absolute;
+        top: -8px;
+        left: 0;
+        right: 0;
+        height: 8px;
+      }
+
+     .hero h2.has-blurb:hover .blurb,.hero h2.has-blurb:focus .blurb,.hero h2.has-blurb:focus-within .blurb {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+     /* end of hover + blurb pop-up AI section */
+      
       footer {
         width: 1440px;
         height: 150px;
@@ -185,6 +234,17 @@
         color: #6B3A3E;
         text-decoration: none;
       }
+      
+      .blurb a:link,
+      .blurb a:visited {
+        color: #D9CF9C;
+        text-decoration: underline;
+      }
+      
+      .blurb a:hover,
+      .blurb a:focus {
+        color: #BC9191;
+      }
 
     </style>
   </head>
@@ -215,11 +275,40 @@
           <img src="skylerphoto-ap.png" width="390" height="367" alt="photo of skyler laxman" class="skyler">
           <img src="lotus-ap.png" width="1224" height="594" alt="lotus background image" class="lotus">
           
-          
-          <h2 class="designer">the designer</h2>
-          <h2 class="contact">contact</h2>
-          <h2 class="skills">skills</h2>
-          <h2 class="education">education</h2>
+<!-- AI was used to create the hover + blurb pop-up effect-->
+          <h2 class="designer has-blurb" tabindex="0">the designer
+          <span class="blurb">I've always been fascinated by how many possibilities can come from a single decision and how different perspectives shape different outcomes. I enjoy exploring different approaches before deciding what resonates with me and the people I'm creating for.<br>
+            <br> Whether discovering new communities or exploring design styles, I believe it's important to understand why something resonates with others before forming an opinion. <br>
+            <br> This openness to different perspectives is what draws me to UX &amp; Design: understanding that everyone experiences the world differently and that good design considers those differences rather than assuming one solution works for everyone. I hope to bring this mindset into my work while continuing to learn from others.</span>
+        </h2>
+        <h2 class="contact has-blurb" tabindex="0">contact
+          <span class="blurb">
+            Email: <a href="mailto:slaxman@uwaterloo.ca">slaxman@uwaterloo.ca</a><br>
+            <br>
+            LinkedIn: <a href="https://www.linkedin.com/in/skyler-laxman-1154333a6/" target="_blank" rel="noopener noreferrer">@skyler-laxman</a><br>
+            <br>
+            Instagram: <a href="https://www.instagram.com/kyr4__s/" target="_blank" rel="noopener noreferrer">@kyr4__s</a>
+          </span>
+        </h2>
+        <h2 class="skills has-blurb" tabindex="0">skills
+          <span class="blurb">Graphic Design | Typography &amp; Layouts | Digital Illustrations <br>
+            <br> Visual Storytelling | Brand Recognition | Creative Problem-Solving <br>
+            <br>Organization | Attention-to-Detail | Adaptability  
+            
+          </span>
+        </h2>
+        <h2 class="education has-blurb" tabindex="0">education
+          <span class="blurb">2025-2029: <br>
+            Bachelors in Global Business &amp; Digital Arts<br>
+          <br>Relevant Courses: 
+            <li>Quantitative Methods</li>
+            <li>Digital Imaging Online Applications</li> 
+            <li>Business Financials</li>
+            <li>Intro to Computer Programming</li>
+            <li>Intro to Microeconomics</li>
+           </span>
+        </h2>
+<!-- end of hover + blurb pop-up AI section--> 
           
         </div>
       </div>
@@ -237,6 +326,5 @@
     
   </body>
 </html>
-
 
 
