@@ -174,7 +174,8 @@
       .info li {
         margin-bottom: 24px;
       }
-      
+  
+ /* (start) Claude was used to create the complex parts of stylesheet. While my own minor edits related to spacing, colour, theme, size, etc*/  
       .slideshow {
         grid-column: 2 / 4;
         margin-left: 30px;
@@ -242,6 +243,7 @@
         font-size: 18px;
         color: #252717;
       }
+   /* (end) Claude was used to create the complex parts of stylesheet. While my own minor edits related to spacing, colour, theme, size, etc*/
       
       footer {
         width: 1440px;
@@ -320,6 +322,7 @@
     <main>
       <div class="container">
         
+<!-- Claude was used to figure how to navigate between project pages and project overview-->
         <div class="hero">
           <p class="back-link"><a href="projects.html">&larr; Back to Projects</a></p>
           
@@ -367,6 +370,7 @@
               
             </div>
 
+<!-- (start) Claude was used to create the container for the slideshow functions. -->
             <div class="slideshow">
               <button class="arrow prev" type="button" aria-label="Previous slide">&larr;</button>
 
@@ -383,6 +387,7 @@
               <p class="slide-count">1 / 6</p>
               
               </div>
+   <!-- (end) Claude was used to create the container for the slideshow functions.  -->
             
           </div>
           
@@ -402,6 +407,7 @@
     </div>
   </footer>
 
+ <!-- (end) Claude was used to create the Javascript for the slideshow functions. -->
     <script>
   const slides = document.querySelectorAll('.slide');
   const count = document.querySelector('.slide-count');
@@ -427,6 +433,7 @@
     if (e.key === 'ArrowRight') showSlide(current + 1);
   });
 </script>
+   <!-- (end) Claude was used to create the Javascript for the slideshow functions. -->
     
   </body>
 </html>
